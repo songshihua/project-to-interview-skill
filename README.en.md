@@ -2,7 +2,7 @@
 
 A Codex skill for **technical interview preparation from real code**. Turn a repository or project description into a study plan for a specific engineering role. Get separate estimates for explaining the project in an interview and rebuilding its core independently.
 
-[中文说明](README.md) · [Skill instructions](SKILL.md) · [Runnable example](examples/lru_cache.py)
+[中文说明](README.md) · [Skill instructions](SKILL.md) · [Runnable example](examples/lru_cache.py) · [MIT License](LICENSE)
 
 ## Try it in a minute
 

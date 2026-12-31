@@ -2,7 +2,7 @@
 
 把一个代码仓库变成一份**按岗位定制的技术面试学习计划**。告诉 Codex 你会什么、想投什么岗、每天有多少时间，就能得到一份带源码入口、动手练习和验收标准的日程表。
 
-**[English](README.en.md)** · [查看完整的 7 天示例](examples/plan.zh-CN.md) · [阅读 Skill 指令](SKILL.md)
+**[English](README.en.md)** · [查看完整的 7 天示例](examples/plan.zh-CN.md) · [阅读 Skill 指令](SKILL.md) · [MIT 许可证](LICENSE)
 
 > 明天开始看一个项目，多久能讲透？面试官追问时，哪几行代码值得回去看？如果只剩一周，该先练什么？
 

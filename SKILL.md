@@ -1,5 +1,6 @@
 ---
 name: project-to-interview-skill
+license: MIT
 description: Turn a codebase, GitHub repository, or project description into a role-specific technical interview study plan with time estimates, daily exercises, and readiness checks. 当用户问一个项目多久能掌握、如何复现和独立开发、怎样按天准备项目面试，或希望按岗位筛选源码重点时使用。单纯改简历、排查故障或做代码审查时不主动触发。
 ---
 
