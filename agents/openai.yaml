@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project to Interview · 项目面试计划"
+  short_description: "从项目源码提炼面试考点，估算学习周期，制定分阶段实战计划"
+  default_prompt: "请用 $project-to-interview-skill 分析当前项目，结合我的基础、目标岗位和每天可用时间，给出学习周期、分阶段任务、每日安排、面试重点和验收目标。"
